@@ -1,0 +1,10 @@
+# Python environment and cache
+venv/
+__pycache__/
+*.pyc
+
+# Compiled binaries and dist folders from the message generator
+dist/
+
+# OS generated files
+.DS_Store
